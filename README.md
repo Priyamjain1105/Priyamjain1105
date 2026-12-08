@@ -1,6 +1,6 @@
 # ⚡ Hello World, I'm Priyam Jain!
 
-### AI Engineer in Progress | Building Intelligent Systems with Python, GenAI & Agentic AI
+### AI Engineer | Building Intelligent Systems with Python, GenAI & Agentic AI
 
 <p align="left">
   <a href="https://github.com/priyamjain1105">
@@ -27,7 +27,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science & Engineering student at VIT Bhopal (2027)**, passionate about building intelligent software systems.
+I'm a **Computer Science & Engineering student at VIT (2027)**, passionate about building intelligent software systems.
 
 My focus lies at the intersection of **Artificial Intelligence, Backend Engineering, and Machine Learning Infrastructure**. I enjoy taking ideas from experimentation to implementation, building AI-powered applications, and understanding the engineering behind reliable and scalable systems.
 
