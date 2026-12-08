@@ -74,22 +74,35 @@ My focus lies at the intersection of **Artificial Intelligence, Backend Engineer
 
 ## 🚀 Featured Projects
 
-### 🤖 Agentic RAG System
-Building an intelligent document question-answering system using LangChain, Ollama, FAISS, and local LLMs, with retrieval-based responses and source citations.
-
 ### 🚚 Agentic AI-Based Supply Chain Optimization
-Developing a disruption-aware logistics routing system using multi-agent AI architectures, LangGraph, FastAPI, and OSRM to handle dynamic road conditions and transportation constraints.
+Developing an **Agentic AI-powered, disruption-aware logistics routing system** using LangGraph, FastAPI, and OSRM. Designed to handle dynamic road disruptions, transportation constraints, and intelligent route optimization through multi-agent architectures.
+
+🔗 [Live Demo](https://github.com/SupplyNet/SupplyNet-Web)
+
+### 🛒 Vendora – Local Vendor Connection Platform
+Developed a full-stack platform connecting local vendors with customers, featuring vendor management, product discovery, and AI-powered sentiment analysis. Built using Flask, MySQL, Cloudinary, and Hugging Face.
+
+🔗 [Live Demo](https://vendora3.vercel.app/) | [GitHub Repository](https://github.com/Priyamjain1105/Vendora-AI-Powered-Service-Marketplace)
+
+### 🤖 Agentic RAG System
+Building an intelligent document question-answering system using LangChain, Ollama, FAISS, and local LLMs, featuring retrieval-based responses, contextual understanding, and source citations.
+
+🔗 [GitHub Repository](YOUR_RAG_GITHUB_LINK)
 
 ### 🔥 Edge AI-Based Safety Monitoring
-Developed computer vision models using YOLOv8 for detecting fire, smoke, PPE compliance, and fall incidents, with a focus on edge deployment.
+Developed computer vision models using YOLOv8 for real-time fire, smoke, PPE compliance, and fall detection, with a focus on optimized edge deployment.
+
+🔗 [GitHub Repository](YOUR_EDGE_AI_GITHUB_LINK)
 
 ### ☁️ AWS-Based Restaurant Management System
-Built and deployed a backend application using Flask, Docker, AWS EC2, and relational database infrastructure.
+Built and deployed a backend application using Flask, Docker, AWS EC2, and relational database infrastructure, demonstrating cloud-based application deployment and management.
+
+🔗 [GitHub Repository](https://github.com/Priyamjain1105/DineLink)
 
 ### 📊 Automated Data Engineering Pipeline
 Developed a scheduled ETL pipeline using Apache Airflow, Docker, and PostgreSQL to automate data extraction, transformation, and storage.
 
----
+🔗 [GitHub Repository](https://github.com/Priyamjain1105/APOD-ETL-Pipeline)
 
 ## ☁️ Certifications
 
