@@ -95,7 +95,7 @@ I enjoy moving beyond experimentation to understand how AI applications are desi
 
 I'm always interested in discussing **AI Engineering, Generative AI, Agentic Systems, Machine Learning, and Backend Engineering**.
 
-- 📧 **Email:** [priyamjainsocial@gmail.com](mailto:priyamjainofficial@gmail.com)
+- 📧 **Email:** [priyamjainofficial@gmail.com](mailto:priyamjainofficial@gmail.com)
 - 💼 **LinkedIn:** [Priyam Jain](https://www.linkedin.com/in/dev-priyam)
 - 🌐 **Portfolio:** [Explore My Portfolio](https://opposite-brook-e71.notion.site/Priyam-Portfolio-167201207a2080009097c22dc905d07b)
 - ✍️ **Technical Writing:** [Medium](https://medium.com/@priyamjainofficial) · [DEV Community](https://dev.to/priyam_jain_f127ddf8c4d8d)
