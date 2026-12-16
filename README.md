@@ -88,18 +88,6 @@ I enjoy moving beyond experimentation to understand how AI applications are desi
 
 - **AWS Certified Solutions Architect – Associate**
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=priyamjain1105&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyamjain1105&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=priyamjain1105&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
 
 ---
 
